@@ -1,0 +1,14 @@
+.box {
+  padding: 8px;
+  margin-bottom: 12px;
+  background: #c0c0c0;
+  border: 2px solid;
+  border-color: #ffffff #404040 #404040 #ffffff;
+}
+
+.input {
+  width: 100%;
+  padding: 3px;
+  border: 2px solid;
+  border-color: #404040 #ffffff #ffffff #404040;
+}

@@ -1,0 +1,32 @@
+.form {
+  padding: 8px;
+  margin-bottom: 12px;
+  background: #c0c0c0;
+  border: 2px solid;
+  border-color: #ffffff #404040 #404040 #ffffff;
+}
+
+.input {
+  width: 100%;
+  margin-bottom: 6px;
+  padding: 3px;
+  border: 2px solid;
+  border-color: #404040 #ffffff #ffffff #404040;
+}
+
+.button {
+  padding: 3px 10px;
+  background: #c0c0c0;
+  border: 2px solid;
+  border-color: #ffffff #404040 #404040 #ffffff;
+  cursor: pointer;
+}
+
+.button:active {
+  border-color: #404040 #ffffff #ffffff #404040;
+}
+
+.error {
+  font-size: 12px;
+  color: #800000;
+}

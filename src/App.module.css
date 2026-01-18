@@ -1,0 +1,13 @@
+.app {
+  width: 360px;
+  margin: 20px auto;
+  padding: 12px;
+  background: #c0c0c0;
+  border: 2px solid;
+  border-color: #ffffff #404040 #404040 #ffffff;
+}
+
+.title {
+  margin: 0 0 12px;
+  font-weight: bold;
+}

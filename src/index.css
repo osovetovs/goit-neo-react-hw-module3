@@ -1,0 +1,11 @@
+* {
+  box-sizing: border-box;
+  font-family: 'MS Sans Serif', Tahoma, Arial, sans-serif;
+  font-size: 14px;
+}
+
+body {
+  margin: 0;
+  background: #c0c0c0;
+  color: #000000;
+}
